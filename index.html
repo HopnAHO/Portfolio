@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aung | Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Aung, a Laravel full-stack web developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-md fixed-top site-nav" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand brand" href="#home">Aung Hein Oo <span>.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-md-center gap-md-1">
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item ms-md-2"><a class="btn btn-accent btn-sm px-3" href="#contact">Contact me</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 1. Above the fold -->
+<header class="hero" id="home">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <img src="./image/photo_2026-12-09_17-21-54.jpg" class="zoom-img rounded-5" onclick="this.classList.toggle('zoomed')" alt="Sample">
+        <p class="hero-hello">Hi, I'm Aung Hein Oo.</p>
+        <p class="hero-hello">Junior Full-Stack Devloper</p>
+        <h1 class="hero-title">I build web apps that people actually use.</h1>
+        <p class="hero-lead">Full-stack developer working from database to browser: Eloquent models, clean controllers, and Blade pages that feel quick and friendly.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="#projects" class="btn btn-accent btn-lg">See my work</a>
+          <a href="#contact" class="btn btn-outline-gray btn-lg">Get in touch</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="code-card" aria-hidden="true">
+          <div class="code-dots"><span></span><span></span><span></span></div>
+            <pre><code><span class="c-g">// routes/web.php</span>
+            Route::<span class="c-o">post</span>('/posts/{post}/react',
+              [ReactionController::class, '<span class="c-o">store</span>']);
+
+            <span class="c-g">// ReactionController</span>
+            $post-><span class="c-o">reactions</span>()
+              -><span class="c-o">updateOrCreate</span>([
+                'user_id' => auth()->id(),
+              ], ['type' => $request->type]);</code>
+            </pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- 2. Featured project -->
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <section class="section m-0" id="projects">
+          <div class="container">
+            <h2 class="section-title">Featured project</h2>
+            <p class="section-sub">What I'm most proud of building so far.</p>
+
+            <div class="project-card">
+              <div class="row g-0">
+                <div class="col-lg-6 project-visual d-flex align-items-center justify-content-center">
+                  <div class="row p-0">
+                    <div class="col-12">
+                      <div class="row">
+                        <div class="col-6">
+                          <img src="./image/pos/Screenshot 2026-12-17 181319.png" class="w-100 my-2 zoom-img2" onclick="this.classList.toggle('zoomed')" alt="Sample">
+                        </div>
+                        <div class="col-6">
+                          <img src="./image/pos/Screenshot 2026-12-17 181505.png"  class="w-100 my-2 zoom-img2" onclick="this.classList.toggle('zoomed')" alt="Sample">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mt-4">
+                      <div class="row">
+                        <div class="col-6">
+                          <img src="./image/pos/Screenshot 2026-12-17 181639.png"  class="w-100 my-2 zoom-img4" onclick="this.classList.toggle('zoomed')" alt="Sample">
+                        </div>
+                        <div class="col-6">
+                          <img src="./image/pos/Screenshot 2026-12-17 181839.png"  class="w-100 my-2 zoom-img4" onclick="this.classList.toggle('zoomed')" alt="Sample">
+                        </div>
+                      </div>
+                    </div>
+                  </div>               
+                </div>
+                <div class="col-lg-6 p-4 p-md-5">
+                  <h3 class="h3 fw-bold">Laravel POS features</h3>
+                  <p class="text-muted-g">A POS app is separate by authantication. It includes normal user(customers), admin and superadmin. <span class="fw-bold">Normal User (customers)</span> can do not only view posts but they also use cart, order, rate, comment and other features. 
+                    As for <span class="fw-bold">Admin</span>, they not only can make post on CRUD process, read customer comment and other features but also use their own dashboard. 
+                    As for <span class="fw-bold">SuperAdmin</span>, can create Admin role and can do Admin's featrues.</p>                  
+                  <div class="mb-3 row" x-data="{ showAll: false }">
+                    <div class="col-12 d-flex justify-content-center">
+                      <button 
+                        type="button" 
+                        @click="showAll = !showAll" 
+                        x-text="showAll ? 'Hide Info' : 'Show Info'"
+                        class="btn btn-accent"> 
+                      </button>
+                    </div>                  
+                    <div class="col">
+                      <ul class="feature-list">
+                        <li x-show="showAll" x-transition><i class="bi bi-check-circle-fill"></i> Rate, comments, and Cart on every post</li>
+                        <li x-show="showAll" x-transition><i class="bi bi-check-circle-fill"></i> Report system so content can be reviewed</li>
+                        <li x-show="showAll" x-transition><i class="bi bi-check-circle-fill"></i> Filtering and search system. Reaction with AJAX, no page reloads</li>
+                        <li x-show="showAll" x-transition><i class="bi bi-check-circle-fill"></i> Eloquent relationships, middleware, and migrations</li>
+                      </ul>
+                      <h3 class="h3 fw-bold" x-show="showAll" x-transition>Demo Account</h3>
+                      <ul>
+                        <!-- Extra items toggled by showAll -->
+                        <li x-show="showAll" x-transition><span class="fw-bold">Admin Role</span></li>
+                        <p x-show="showAll" x-transition>Email - demoadmin@gmail.com , Password - aung1234</p>
+                        <li x-show="showAll" x-transition><span class="fw-bold">User Role</span></li>
+                        <p x-show="showAll" x-transition>Email - demouser@gmail.com , Password - aung1234</p>
+                      </ul> 
+                    </div>                                           
+                    </div>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    <span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Blade</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span><span class="tag">Alpine.js</span>
+                  </div>
+                  <div class="col-8 d-flex flex-wrap gap-3">
+                    <a href="https://mypos.infinityfree.io" class="btn btn-accent" target="_blank">View live demo</a>
+                    <a href="https://github.com/HopnAHO/POS-Project1" class="btn btn-outline-gray" target="_blank"><i class="bi bi-github me-1"></i> Source code</a>                   
+                  </div>                                
+                </div>
+              </div>
+            </div>
+          </div>
+      </section>
+    </div>
+
+    <!-- Phan Mee Ein project -->
+    <div class="carousel-item">
+      <section class="section m-0" id="projects">
+          <div class="container">
+            <h2 class="section-title">Featured project</h2>
+            <p class="section-sub">What I'm most proud of building so far.</p>
+
+            <div class="project-card">
+              <div class="row g-0">
+                <div class="col-lg-6 project-visual d-flex align-items-center justify-content-center">
+                  <div class="row p-0">
+                    <div class="col-12">
+                      <div class="row">                       
+                        <div class="col-6">
+                          <img src="./image/phanmeeein/Screenshot 2026-12-17 215633.png"  class="w-100 my-2 zoom-img2" onclick="this.classList.toggle('zoomed')" alt="Sample">
+                        </div>
+                        <div class="col-6">
+                          <img src="./image/phanmeeein/Screenshot 2026-12-17 220227.png" class="w-100 my-2 zoom-img2" onclick="this.classList.toggle('zoomed')" alt="Sample">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 mt-4">
+                      <div class="row">
+                        <div class="col-6">
+                          <img src="./image/phanmeeein/Screenshot 2026-12-17 215824.png"  class="w-100 my-2 zoom-img4" onclick="this.classList.toggle('zoomed')" alt="Sample">
+                        </div>
+                        <div class="col-6">
+                          <img src="./image/phanmeeein/Screenshot 2026-12-17 215951.png"  class="w-100 my-2 zoom-img4" onclick="this.classList.toggle('zoomed')" alt="Sample">
+                        </div>
+                      </div>
+                    </div>
+                  </div>               
+                </div>
+                <div class="col-lg-6 p-4 p-md-5">
+                  <h3 class="h3 fw-bold">Project Name - Phan Mee Ein (Little glass light)</h3>
+                  <p class="text-muted-g">This app support to be people as shearing knowledge, find the knowlege and want to avoid socialmedia. This app is separate by authantication. It includes normal user(as students), admin(Author) and superadmin. <span class="fw-bold">Normal User</span> can do not only view posts but they also use reaction, comment, request to promote and other features. 
+                    As for <span class="fw-bold">Admin(Author)</span>, they not only can make post on CRUD process, read user comment and other features but also use their own dashboard. 
+                    As for <span class="fw-bold">SuperAdmin</span>, can create Admin(Author) role and can do Admin's featrues.</p>                  
+                  <div class="mb-3 row" x-data="{ showAll: false }">
+                    <div class="col-12 d-flex justify-content-center">
+                      <button 
+                        type="button" 
+                        @click="showAll = !showAll" 
+                        x-text="showAll ? 'Hide Info' : 'Show Info'"
+                        class="btn btn-accent"> 
+                      </button>
+                    </div>                  
+                    <div class="col">
+                      <ul class="feature-list">
+                        <li x-show="showAll" x-transition><i class="bi bi-check-circle-fill"></i> Reaction, comments and report every post</li>
+                        <li x-show="showAll" x-transition><i class="bi bi-check-circle-fill"></i> Report system so content can be reviewed</li>
+                        <li x-show="showAll" x-transition><i class="bi bi-check-circle-fill"></i> Filtering and search system. Reaction with AJAX, no page reloads</li>
+                        <li x-show="showAll" x-transition><i class="bi bi-check-circle-fill"></i> Eloquent relationships, middleware, and migrations</li>
+                      </ul>
+                      <h3 class="h3 fw-bold" x-show="showAll" x-transition>Demo Account</h3>
+                      <ul>
+                        <!-- Extra items toggled by showAll -->
+                        <li x-show="showAll" x-transition><span class="fw-bold">SuperAdmin role</span></li>
+                        <p x-show="showAll" x-transition>Email - supreadmin@gmail.com , super - aung1234</p>
+                        <li x-show="showAll" x-transition><span class="fw-bold">Author Role</span></li>
+                        <p x-show="showAll" x-transition>Email - demoadmin@gmail.com , Password - aung1234</p>
+                        <li x-show="showAll" x-transition><span class="fw-bold">User Role</span></li>
+                        <p x-show="showAll" x-transition>Email - demouser@gmail.com , Password - aung1234</p>
+                      </ul> 
+                    </div>                                           
+                    </div>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    <span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Blade</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span><span class="tag">Alpine.js</span>
+                  </div>
+                  <div class="col-8 d-flex flex-wrap gap-3">
+                    <a href="https://phanmeeein.infinityfree.io" class="btn btn-accent" target="_blank">View live demo</a>
+                    <a href="https://github.com/HopnAHO/PhanMeeEin" class="btn btn-outline-gray" target="_blank"><i class="bi bi-github me-1"></i> Source code</a>                   
+                  </div>                                
+                </div>
+              </div>
+            </div>
+          </div>
+      </section>
+    </div>
+    
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <i class="fa-solid fa-angle-left text-dark fs-4"></i>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <i class="fa-solid fa-chevron-right text-dark fs-4"></i>
+  </button>
+</div>
+
+
+
+<!-- 3. Technical skills -->
+<section class="section section-soft" id="skills">
+  <div class="container">
+    <h2 class="section-title">Technical skills</h2>
+    <p class="section-sub">The tools I use to take an idea from database to screen.</p>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-xl-4">
+        <div class="skill-box">
+          <h3 class="skill-head"><i class="bi bi-server"></i> Backend</h3>
+          <div><span class="dot fs-3">.  </span><span>Laravel & PHP</span></div>
+          <div><span class="dot fs-3">.  </span><span>Python</span></div>
+          <div><span class="dot fs-3">.  </span><span>Eloquent ORM & Query Bilder</span></div>
+          <div><span class="dot fs-3">.  </span><span>Middleware, Rounting & Migration</span></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-xl-4">
+        <div class="skill-box">
+          <h3 class="skill-head"><i class="bi bi-window"></i> Frontend</h3>
+          <div><span class="dot fs-3">.  </span><span>Blade Template</span></div>
+          <div><span class="dot fs-3">.  </span><span>HTML, CSS & Bootstrap</span></div>
+          <div><span class="dot fs-3">.  </span><span>Vue.js</span></div>
+          <div><span class="dot fs-3">.  </span><span>JavaScript, AJAX & Fetch</span></div>
+          <div><span class="dot fs-3">.  </span><span>Tkinter(Build in Method at Python) </span></div>
+        </div>
+      </div>
+      <div class="col-md-12 col-xl-4">
+        <div class="skill-box">
+          <h3 class="skill-head"><i class="bi bi-wrench-adjustable"></i> Tools</h3>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Composer</span>
+            <span class="tag">Artisan CLI</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">Postman</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. About & learning journey -->
+<section class="section" id="about">
+  <div class="container">
+      <div class="col">
+        <h2 class="section-title">About me</h2>
+        <p class="text-muted-g">
+          After graduating, I moved to Yangon and started my career as an Assistant Manager in Administration at a cinema, building on the part-time experience I gained during university. Over the next two years, I developed strong organizational skills and grew deeply passionate about office operations, administration, and human resources.
+        </p>
+        <p class="text-muted-g">
+          My career took an unexpected turn when I enrolled in an Advanced Excel course for work. Exploring functions, conditionals, and arrays sparked a fascination with step-by-step algorithmic thinking—and I realized this logic was the exact foundation of how software applications work. A conversation with a friend in Computer Science confirmed my intuition, helping me discover my true calling: web development.
+        </p>
+        <p class="text-muted-g">
+          Pivoting into an unfamiliar field after nearly eight years in corporate administration was no small feat, especially when political instability forced me to relocate to Thailand in April 2024. While navigating language barriers and working various jobs to support myself, I stayed committed to my goal. I completed a Full-Stack Developer program on Code Lab, where I began building web projects using Laravel and Vue.js.
+        </p>
+        <p class="text-muted-g">
+          To solidify my technical foundation, I pursued a Diploma in Computer Science at SUM University, diving deep into algorithms, system architecture, networking, and security. My dedication paid off when my final project earned both the Best Developer Award and the Creative Innovation Award.
+        </p>
+        <p class="text-muted-g">
+          Today, I am driven to build meaningful applications that create real value for others. Embracing the mindset that errors are part of daily life and learning new things is my passion, I continue to grow as a developer with curiosity, humility, and resilience.
+        </p>
+      </div>
+      <div class="col">
+        <h2 class="section-title">Learning journey</h2>
+        <div class="row">
+          <div class="col-lg-5">
+            <ol class="timeline">
+              <li><h3>HTML, CSS &amp; JavaScript</h3><p>Learned how pages are built, styled, and made interactive.</p></li>
+              <li><h3>Bootstrap &amp; responsive design</h3><p>Made layouts that work on phones, tablets, and desktops.</p></li>
+              <li><h3>Laravel fundamentals</h3><p>Routing, controllers, Blade, migrations, and Eloquent relationships.</p></li>
+              <li><h3>Full-stack features</h3><p>Built reactions, comments, bookmarks, and filtering with AJAX.</p></li>
+              <li><h3>Next up</h3><p>Deeper testing, authentication patterns, and APIs.</p></li>
+            </ol>
+          </div>
+          <div class="col-lg-5 offset-1">
+            <ol class="timeline">
+              <li><h3>Hosting &amp; Deployment</h3><p>Learn how to deploy laravel project</p></li>
+              <li><h3>Python Fundamental</h3><p>Carate small app, data science, and data analyse</p></li>
+              <li class="now"><h3>Now</h3><p>Deeper learning, Create new project, and find the job.</p></li>
+            </ol>
+          </div>
+        </div>
+        
+      </div>
+  </div>
+</section>
+
+<!-- Contact & social -->
+<section class="section section-accent" id="contact">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5">
+        <h2 class="section-title text-white">Let's build something together</h2>
+        <p class="text-white-75">Have a project, an internship, or a question? Send me a message and I'll reply soon.</p>
+        <div class="d-flex gap-3 mt-4">
+          <a href="https://github.com/HopnAHO" class="social" aria-label="GitHub" target="_blank" rel="noopener"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/aung-hein-oo" class="social" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a>
+          <a href="https://facebook.com/aung.hein.710238" class="social" aria-label="Facebook" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a>
+          <a href="mailto:hopnzara@gmail.com" class="social" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+          <a href="https://line.me/ti/p/aungheinoo1830" target="_blank" class="social"><i class="bi bi-line mt-1"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+    <span>&copy; <span id="year"></span> Aung. All rights reserved.</span>
+    <a href="#home">Back to top</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script>
+  // Don't let the carousel slide while a screenshot is zoomed
+  const slider = document.getElementById('carouselExampleAutoplaying');
+  slider.addEventListener('slide.bs.carousel', e => {
+    if (slider.querySelector('.zoomed')) e.preventDefault();
+  });
+</script>
+<!-- Include Alpine.js in your <head> -->
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</body>
+</html>
